@@ -3,7 +3,7 @@ layout: post
 title: 如何汉化darktable？
 date: 2021-02-28
 categories: blog
-tags: [Win]
+tags: [Win, win, windows, linux, MacOS, darktable]
 description: 如何汉化darktable？
 
 ---
@@ -22,6 +22,8 @@ description: 如何汉化darktable？
 
 ## 第三步：安装poedit，编译 po 文件为 mo 文件
 
+POEDIT官网：[https://poedit.net/](https://poedit.net/)
+
 #### Linux：
 
 `sudo apt-get install poedit`
@@ -34,6 +36,9 @@ description: 如何汉化darktable？
 
 另存为 mo 文件，文件名保存为 darktable.mo
 
+#### MacOS:
+
+编译 po 文件为 mo 文件
 
 也可以直接使用我编译好的 darktable.mo 文件: [https://azraelgreen.github.io/darktable.mo](https://azraelgreen.github.io/darktable.mo)
 
@@ -41,7 +46,17 @@ description: 如何汉化darktable？
 
 ## 第四步：将darktable.mo拷贝到darktable安装目录
 
-目录位置：`X:\Program Files\darktable\share\locale\zh_CN\LC_MESSAGES`
+#### Linux:
+
+`cp darktable.mo /usr/share/locale/zh_CN/LC_MESSAGES/`
+
+#### Win：
+
+目录：`X:\Program Files\darktable\share\locale\zh_CN\LC_MESSAGES`
+
+#### MacOS:
+
+目录：`应用程序/darktable/Contents/Resources/share/locale/zh_CN/LC_MESSAGES/`
 
 
 
